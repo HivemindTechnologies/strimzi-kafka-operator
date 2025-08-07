@@ -1,0 +1,57 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2025-07-24T23:24:55Z",
+      "resolved": "github:NixOS/nixpkgs/0d00f23f023b7215b3f1035adb5247c8ec180dbc?lastModified=1753399495&narHash=sha256-7XG%2FQBqhrYOyA2houjRTL2NMa7IKZZ%2FsomBqr%2BQ%2F6Wo%3D"
+    },
+    "maven@latest": {
+      "last_modified": "2025-07-19T04:40:28Z",
+      "resolved": "github:NixOS/nixpkgs/6b4955211758ba47fac850c040a27f23b9b4008f#maven",
+      "source": "devbox-search",
+      "version": "3.9.11",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/r4r6683ig0qgfz1g97psb2af1m2f71vj-maven-3.9.11",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/r4r6683ig0qgfz1g97psb2af1m2f71vj-maven-3.9.11"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/dq5dbzv6yx71vrzlh50zk7anflraqqbk-maven-3.9.11",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/dq5dbzv6yx71vrzlh50zk7anflraqqbk-maven-3.9.11"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/jh98kn4h35ar7gp6v5g44n1yd1180y90-maven-3.9.11",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/jh98kn4h35ar7gp6v5g44n1yd1180y90-maven-3.9.11"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/7bgnrmywa18gpf7j0j7l910xichs1171-maven-3.9.11",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/7bgnrmywa18gpf7j0j7l910xichs1171-maven-3.9.11"
+        }
+      }
+    }
+  }
+}
